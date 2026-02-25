@@ -1,0 +1,462 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-13 23:19+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: quiz_editor.py:47
+msgid "⚠️ Accolade non fermée"
+msgstr ""
+
+#: quiz_editor.py:79
+#, python-brace-format
+msgid "Aperçu du rendu ({label}) :</div>"
+msgstr ""
+
+#: quiz_editor.py:92
+msgid "Le nom du fichier ne peut pas être vide."
+msgstr ""
+
+#: quiz_editor.py:105
+#, python-brace-format
+msgid "Fichier enregistré proprement sous `{filename}`"
+msgstr ""
+
+#: quiz_editor.py:173
+msgid "Nouveau Quiz"
+msgstr ""
+
+#: quiz_editor.py:184
+msgid "Entrez un titre ici"
+msgstr ""
+
+#: quiz_editor.py:198 quiz_editor.py:206 quiz_editor.py:207 quiz_editor.py:544
+msgid "Aucune"
+msgstr ""
+
+#: quiz_editor.py:221
+#, python-brace-format
+msgid "Éditeur YAML - {FILE_PATH}"
+msgstr ""
+
+#: quiz_editor.py:311 quiz_editor.py:741
+msgid "Titre du document"
+msgstr ""
+
+#: quiz_editor.py:350
+msgid ""
+"⚠️ Fichier encrypté avec mot de passe. Assurez vous d'utiliser l'option "
+"`mandatoryInternet=True` à l'initiatlisation du quiz"
+msgstr ""
+
+#: quiz_editor.py:357
+msgid "Configuration de l'export"
+msgstr ""
+
+#: quiz_editor.py:362
+msgid "mon_quiz"
+msgstr ""
+
+#: quiz_editor.py:363
+msgid "Nom du fichier (sans extension)"
+msgstr ""
+
+#: quiz_editor.py:364
+msgid "Réindexer les labels de questions"
+msgstr ""
+
+#: quiz_editor.py:365
+msgid "Réindexe pour assurer la continuité des labels, eg: quiz1, quiz2, etc"
+msgstr ""
+
+#: quiz_editor.py:367
+msgid "Sans titre"
+msgstr ""
+
+#: quiz_editor.py:382 quiz_editor.py:435 quiz_editor.py:700
+msgid "Extrait (YAML)"
+msgstr ""
+
+#: quiz_editor.py:383 quiz_editor.py:385
+msgid "YAML crypté"
+msgstr ""
+
+#: quiz_editor.py:383 quiz_editor.py:387
+msgid "YAML encodé"
+msgstr ""
+
+#: quiz_editor.py:383
+msgid "YAML sans encodage"
+msgstr ""
+
+#: quiz_editor.py:394
+msgid "Mot de passe"
+msgstr ""
+
+#: quiz_editor.py:394
+msgid "💡 Ce pwd participe à l'encryption"
+msgstr ""
+
+#: quiz_editor.py:404
+msgid ""
+"💡 Ce mode permet de sauvegarder tout ou partie des questions en un nouveau "
+"fichier, "
+msgstr ""
+
+#: quiz_editor.py:405
+msgid "avec encryptage optionnel. "
+msgstr ""
+
+#: quiz_editor.py:407 quiz_editor.py:700
+msgid "Interactif (Entraînement)"
+msgstr ""
+
+#: quiz_editor.py:412
+msgid "💡 Ce mode permet l'autocorrection immédiate pour les élèves."
+msgstr ""
+
+#: quiz_editor.py:414 quiz_editor.py:700
+msgid "Examen (Serveur)"
+msgstr ""
+
+#: quiz_editor.py:415
+msgid "URL du serveur de réception"
+msgstr ""
+
+#: quiz_editor.py:422
+msgid "Veuillez saisir l'URL du serveur pour continuer."
+msgstr ""
+
+#: quiz_editor.py:425
+msgid "Points négatifs (malus -1)"
+msgstr ""
+
+#: quiz_editor.py:430
+msgid "💡 Extraction au format LaTeX-AMC."
+msgstr ""
+
+#: quiz_editor.py:437
+#, python-brace-format
+msgid "⬇️ Télécharger {file_name}{extension}"
+msgstr ""
+
+#: quiz_editor.py:453
+#, python-brace-format
+msgid "⬇️ Télécharger {file_name}{mode}{extension}"
+msgstr ""
+
+#: quiz_editor.py:464
+#, python-brace-format
+msgid "⬇️ Télécharger {file_name}_qo{mode}{extension} (questions only)"
+msgstr ""
+
+#: quiz_editor.py:479
+msgid "📂 Navigation"
+msgstr ""
+
+#: quiz_editor.py:484
+msgid "📥 Importer un nouveau fichier"
+msgstr ""
+
+#: quiz_editor.py:488
+msgid "Choisir un fichier"
+msgstr ""
+
+#: quiz_editor.py:490
+msgid "Charge le contenu d'un fichier YAML dans l'éditeur"
+msgstr ""
+
+#: quiz_editor.py:511
+#, python-brace-format
+msgid "Fichier `{file_name}` chargé avec succès !"
+msgstr ""
+
+#: quiz_editor.py:515
+msgid "Erreur de lecture :"
+msgstr ""
+
+#: quiz_editor.py:519
+msgid "🎰🎲♠ Gestion des quizzes"
+msgstr ""
+
+#: quiz_editor.py:533
+#, python-brace-format
+msgid "Toutes ({len_all})"
+msgstr ""
+
+#: quiz_editor.py:534
+msgid "Catégorie"
+msgstr ""
+
+#: quiz_editor.py:535 quiz_editor.py:548
+msgid "Toutes"
+msgstr ""
+
+#: quiz_editor.py:538
+msgid "Filtrer par Tags"
+msgstr ""
+
+#: quiz_editor.py:539
+msgid "Choisir un tag"
+msgstr ""
+
+#: quiz_editor.py:574
+#, python-brace-format
+msgid "Choisir une question parmi {lenf}"
+msgstr ""
+
+#: quiz_editor.py:591 quiz_editor.py:1022
+msgid "👯 Dupliquer"
+msgstr ""
+
+#: quiz_editor.py:607 quiz_editor.py:1017
+msgid "🗑️ Supprimer"
+msgstr ""
+
+#: quiz_editor.py:612
+msgid "❗ Confirmer ?"
+msgstr ""
+
+#: quiz_editor.py:620
+msgid "Dernier quiz !"
+msgstr ""
+
+#: quiz_editor.py:623
+msgid "Annuler"
+msgstr ""
+
+#: quiz_editor.py:629
+msgid "➕ Nouveau Quiz"
+msgstr ""
+
+#: quiz_editor.py:635
+msgid "Nouvelle question"
+msgstr ""
+
+#: quiz_editor.py:636
+msgid "Choix 1"
+msgstr ""
+
+#: quiz_editor.py:647
+msgid "📤 Exportation"
+msgstr ""
+
+#: quiz_editor.py:655
+msgid "✅ Tout cocher"
+msgstr ""
+
+#: quiz_editor.py:663
+msgid "❌ Tout décocher"
+msgstr ""
+
+#: quiz_editor.py:671
+msgid "Sélectionner les questions"
+msgstr ""
+
+#: quiz_editor.py:690
+#, python-brace-format
+msgid "**{lsq} question(s) sélectionnée(s)**"
+msgstr ""
+
+#: quiz_editor.py:699
+msgid "Choisir le format d'export"
+msgstr ""
+
+#: quiz_editor.py:704
+msgid "Configurer & Exporter"
+msgstr ""
+
+#: quiz_editor.py:710
+msgid "Cochez des questions pour exporter."
+msgstr ""
+
+#: quiz_editor.py:744
+msgid "Le titre principal du fichier YAML (clé 'title') - Modifiable ici."
+msgstr ""
+
+#: quiz_editor.py:750
+#, python-brace-format
+msgid "Fichier en cours : `{shared_fn}`"
+msgstr ""
+
+#: quiz_editor.py:756
+msgid "Modifiez pour 'Enregistrer sous'."
+msgstr ""
+
+#: quiz_editor.py:759
+msgid "'Enregistrer sous'."
+msgstr ""
+
+#: quiz_editor.py:775
+msgid "💾 Enregistrer"
+msgstr ""
+
+#: quiz_editor.py:778
+msgid "YAML nettoyé et enregistré ✔️"
+msgstr ""
+
+#: quiz_editor.py:784
+msgid "Télécharger !"
+msgstr ""
+
+#: quiz_editor.py:789
+msgid "Uniquement APRÈS avoir enregistré le YAML"
+msgstr ""
+
+#: quiz_editor.py:819
+#, python-brace-format
+msgid "Édition de {current_quiz}"
+msgstr ""
+
+#: quiz_editor.py:828
+msgid "Exporter"
+msgstr ""
+
+#: quiz_editor.py:832
+msgid "Cocher pour inclure cette question dans le futur export YAML"
+msgstr ""
+
+#: quiz_editor.py:861
+msgid "🗂️ Catégorie"
+msgstr ""
+
+#: quiz_editor.py:865
+msgid "Catégorie de la question"
+msgstr ""
+
+#: quiz_editor.py:869
+msgid "➕ Nouvelle catégorie..."
+msgstr ""
+
+#: quiz_editor.py:871
+msgid "Nom de la nouvelle catégorie"
+msgstr ""
+
+#: quiz_editor.py:872
+msgid "Saisissez le nom ici..."
+msgstr ""
+
+#: quiz_editor.py:874
+msgid "Tapez pour ajouter la catégorie"
+msgstr ""
+
+#: quiz_editor.py:900
+msgid "🏷️ Tags (Difficulté, Thème secondaire...)"
+msgstr ""
+
+#: quiz_editor.py:904
+msgid "Choisir ou entrer un nouveau tag"
+msgstr ""
+
+#: quiz_editor.py:922
+msgid "Texte de la question"
+msgstr ""
+
+#: quiz_editor.py:925
+msgid "Supporte le Markdown et le LaTeX (ex: $x^2$)."
+msgstr ""
+
+#: quiz_editor.py:937
+msgid "Définit le comportement de validation du quiz."
+msgstr ""
+
+#: quiz_editor.py:940 quiz_editor.py:977
+msgid "Label"
+msgstr ""
+
+#: quiz_editor.py:942
+msgid "Label de la question."
+msgstr ""
+
+#: quiz_editor.py:945
+msgid "🔗 Contraintes logiques (XOR, IMPLY...)"
+msgstr ""
+
+#: quiz_editor.py:960
+msgid "Supprimer cette contrainte"
+msgstr ""
+
+#: quiz_editor.py:964
+msgid "➕ Ajouter une contrainte"
+msgstr ""
+
+#: quiz_editor.py:970
+msgid "Propositions"
+msgstr ""
+
+#: quiz_editor.py:977
+msgid "Identifiant court de la proposition."
+msgstr ""
+
+#: quiz_editor.py:982
+msgid "Correct ?"
+msgstr ""
+
+#: quiz_editor.py:986
+msgid "Valeur attendue"
+msgstr ""
+
+#: quiz_editor.py:1000
+msgid "Texte"
+msgstr ""
+
+#: quiz_editor.py:1001
+msgid "Proposition"
+msgstr ""
+
+#: quiz_editor.py:1003
+msgid "Explication (réponse)"
+msgstr ""
+
+#: quiz_editor.py:1003
+msgid "Message affiché après la validation."
+msgstr ""
+
+#: quiz_editor.py:1004
+msgid "Indice (tip)"
+msgstr ""
+
+#: quiz_editor.py:1004
+msgid "Indice optionnel."
+msgstr ""
+
+#: quiz_editor.py:1008
+msgid "Bonus"
+msgstr ""
+
+#: quiz_editor.py:1008
+msgid "Points ajoutés (défaut = 1)."
+msgstr ""
+
+#: quiz_editor.py:1009
+msgid "Malus"
+msgstr ""
+
+#: quiz_editor.py:1009
+msgid "Points retirés (défaut = 0)."
+msgstr ""
+
+#: quiz_editor.py:1025
+msgid "copie"
+msgstr ""
+
+#: quiz_editor.py:1035
+msgid "➕ Ajouter une proposition"
+msgstr ""
+
+#: quiz_editor.py:1040
+msgid "Utilisez la barre latérale pour naviguer ou créer un nouveau quiz."
+msgstr ""
